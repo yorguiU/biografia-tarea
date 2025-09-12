@@ -19,3 +19,7 @@ Route::get('/niñez', function () {
     return view('miniñes');
 });
 
+Route::get('/adolescencia', function () {
+    return view('miadolesencia');
+});
+
