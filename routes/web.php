@@ -10,3 +10,7 @@ Route::get('/', function () {
 Route::get('/name', function () {
     return view('mi_name'); 
 });
+
+Route::get('/procedencia', function () {
+    return view('procedencia');
+});
