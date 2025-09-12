@@ -14,3 +14,8 @@ Route::get('/name', function () {
 Route::get('/procedencia', function () {
     return view('procedencia');
 });
+
+Route::get('/niñez', function () {
+    return view('miniñes');
+});
+
