@@ -26,3 +26,7 @@ Route::get('/adolescencia', function () {
 Route::get('/presente', function () {
     return view('mi_presente');
 });
+
+Route::get('/metas', function () {
+    return view('mis_metas');
+});
