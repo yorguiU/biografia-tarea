@@ -23,3 +23,6 @@ Route::get('/adolescencia', function () {
     return view('miadolesencia');
 });
 
+Route::get('/presente', function () {
+    return view('mi_presente');
+});
